@@ -1,0 +1,21 @@
+{
+    "name": "UiFacade",
+    "rootNamespace": "",
+    "references": [
+        "GUID:f51ebe6a0ceec4240a699833d6309b23",
+        "GUID:0d8beb7f090555447a6cf5ce9e54dbb4",
+        "GUID:b47018424c036c5458267d0d6ce9b856",
+        "GUID:df380645f10b7bc4b97d4f5eb6303d95",
+        "GUID:7c4d9f08d54dbf84a82a2992b5dc80a0",
+        "GUID:e0fe436d3ca0dad4d9ebc212e1b0421d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
